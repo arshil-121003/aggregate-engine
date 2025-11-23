@@ -1,0 +1,21 @@
+[package]
+name = "agg_engine"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+napi = { version = "2", features = ["latin1"] }
+napi-derive = "2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1"
+indexmap = { version = "2", features = ["serde"] }  
+ahash = "0.8"
+regex = "1"
+itertools = "0.13"
+smallvec = "1"
+
+[build-dependencies]
+napi-build = "2"
